@@ -1,0 +1,26 @@
+{
+  "name": "flow-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that drives Google Flow (flow.google.com) to create characters, queue Veo/Nano Banana generations and download results in 1080p.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "google-flow",
+    "veo",
+    "ai-video",
+    "playwright"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright-core": "^1.65.2",
+    "zod": "^4.6.7"
+  },
+  "bin": {
+    "flow-mcp": "src/index.js"
+  }
+}
